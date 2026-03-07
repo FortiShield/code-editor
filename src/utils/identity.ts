@@ -24,7 +24,9 @@ export const getBrowserVersion = () => {
 export const getPackageVersion = () => {
   try {
     // @ts-ignore
-    return window.CODEIUM_REACT_CODE_VERSION ? window.CODEIUM_REACT_CODE_VERSION : null;
+    return window.CODEIUM_REACT_CODE_VERSION
+      ? window.CODEIUM_REACT_CODE_VERSION
+      : null;
   } catch (e) {
     return null;
   }

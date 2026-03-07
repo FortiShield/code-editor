@@ -7,5 +7,5 @@ if (process.env.CODEIUM_ENV === "monorepo") {
     "pnpm buf generate ../../.. --path ../../language_server_pb/language_server.proto --include-imports"
   );
 } else {
-  execSync("pnpm buf generate");
+  execSync("pnpm buf generate")
 }
